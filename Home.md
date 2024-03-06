@@ -34,3 +34,13 @@ Cara menemukan index tengah adalah dengan menambahkan index terendah dengan inde
 
 ### Binary Search pada Python
 ![Screenshot 2024-03-06 233349](https://github.com/AthayaAlfarabi/Algoritma-dan-Struktur-Data/assets/162424152/16e27955-0a48-454f-9c04-8c9f6747ad47)
+
+### Running Time 
+Pada umumnya kalian perlu memilih algoritma yang paling efisien, untuk mengoptimalkan waktu atau tempat. Linear time merupakan maksimum percobaan sesuai dengan ukuran listnya. Binary search berjalan pada logarithmic time
+
+### Big O Notation
+Big O Notation merupakan notasi yang spesial yang memberitahu seberapa cepat suatu algoritma berjalan. Big O tidak menyatakan kecepatannya dalam bentuk detik. Big O membiarkanmu membandingkan beberapa macam operasi dan juga memberitahu seberapa cepat algoritmanya berkembang. 
+
+![Screenshot 2024-03-07 001507](https://github.com/AthayaAlfarabi/Algoritma-dan-Struktur-Data/assets/162424152/2932e8ac-ff1b-4c62-bf79-265c8d620955)
+
+Disini akan ditunjukkan jumlah operasi suatu algoritma akan membuatnya. Disebut Big O dikarenakan diletakkannya huruf O besar didepan jumlah operasinya. 
